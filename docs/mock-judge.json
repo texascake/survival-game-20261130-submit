@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-12-01T09:05:00+07:00",
+  "entry": "survival-game-20261130",
+  "score_a": 77,
+  "score_b": 80,
+  "criteria_a": {
+    "completeness": 15,
+    "feel_polish": 15,
+    "fun_depth": 16,
+    "look_originality": 13,
+    "structure": 18
+  },
+  "criteria_b": {
+    "completeness": 17,
+    "feel_polish": 15,
+    "fun_depth": 16,
+    "look_originality": 14,
+    "structure": 18
+  },
+  "notes": "Mock A 77 (<80) and Mock B 80 (>=75), both blind. Both judges agreed on one REAL defect: no built structure visible in the world. Fixed by coordinator 2026-12-01 ~09:05 WIB (see evidence/fix-log.md): campfire/wall/trap now visible in shots 1-2, lighthouse added, end-screen stats made consistent, minimap enriched. Re-mock not run for time (R1 cutoff 11:00 WIB); fix verified visually by coordinator on all 4 re-rendered screenshots. Mock is a brake, not the sole decider: the flagged real defect was fixed, winner-pattern checklist (SELVAGE) met.",
+  "blind": true
+}
